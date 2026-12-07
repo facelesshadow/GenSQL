@@ -1,3 +1,11 @@
+### 07-12-2026
+
+- OpenAI Key got stolen - 15 USD credits in negative. (Only used the key for papermind evals in August with GPT5. GPT6 Extensive Usage recorded on Oct 7 TToTT)
+- Decided on the exact architecture inspired from MAC-SQL and other papers mentioned below.
+- Added a test db to build the arch around.
+
+
+
 ### 06-12-2026
 
 - Laid the foundation, Decided rough roadmap, measurables and outcomes.
