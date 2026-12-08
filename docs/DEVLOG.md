@@ -1,3 +1,16 @@
+### 08-12-2026
+
+- Improved the Architecture - Read Access of db to Schema Grounding Node, a schema sufficiency checker (and retry loop x n), a SQL Query Gen loop with read access to db, a SQL Query Checker (retry loop), Executor, Error Handler (retry loop).
+- Read access given to both the nodes go through a Validity layer to make sure of few things - 
+1. No SELECT *
+2. No UPDATE / DELETE / INSERT / DROP or anything other than allowed.
+3. Only limited number of rows being returned.
+All this mostly for limiting input tokens and dodging unnecessary context (validity layer being a function which is called before query exec in the db tool)
+
+Current input is assumed to be a DB with no corresponding documentation. 
+In Future, IF documentation is to be incorporated along with DB, it will be as easy as adding another field to the graph state and maintaining it on various levels.
+Final arch will include options for both. UI will make that clear too. 
+
 ### 07-12-2026
 
 - OpenAI Key got stolen - 15 USD credits in negative. (Only used the key for papermind evals in August with GPT5. GPT6 Extensive Usage recorded on Oct 7 TToTT)
