@@ -1,3 +1,14 @@
+### 09-12-2026
+
+- Introduced CODEX for making the first iteration of the graph. 
+- It made so many arch changes that its not the same graph anymore.
+- Midway through basic testing, its limit got exhausted. 1 MONTH. FUCKING ONE MONTH COOLDOWN. WHAT THE ACTUAL FUCK.
+- Will code all this by hand, incremental coding / help from assistants. No coding agents. Cuz the way coding agents code, its fast and better, 
+but the thing is not yours anymore. 
+- Commiting all the larp for now, will clean up the repo tommorow. 
+- Incremental coding | Inspired by &rarr; Deceptive Reasoning + Advanced Rag (PaperMind).
+
+
 ### 08-12-2026
 
 - Improved the Architecture - Read Access of db to Schema Grounding Node, a schema sufficiency checker (and retry loop x n), a SQL Query Gen loop with read access to db, a SQL Query Checker (retry loop), Executor, Error Handler (retry loop).
