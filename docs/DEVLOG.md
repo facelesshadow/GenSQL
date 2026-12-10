@@ -1,3 +1,8 @@
+### 10-12-2026
+
+Trying another coding agent (WTF)
+Will do the tests tmrw
+
 ### 09-12-2026
 
 - Introduced CODEX for making the first iteration of the graph. 
